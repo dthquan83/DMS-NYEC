@@ -1,0 +1,53 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+
+# next.js
+.next
+/.next/
+/out/
+
+# production
+/build
+/dist
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# firebase
+.firebase
+firebase.json
+.firebaserc
+
+# claude
+.claude
+.claude.json
+.claude.yaml
+.claude.yml
+.claude.yaml.lock
+.claude.yml.lock
+.claude.yaml.lock.json
+.claude.yml.lock.json
+.claude.yaml.lock.json
+
+# MacOS
+.DS_Store
+
+# prompts
+prompts.txt
+
+backup/
